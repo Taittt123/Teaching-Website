@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tai Belke</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,750&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f4;--ink:#14302e;--soft:#4d6866;--mark:#2b50d8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#102322;--ink:#e6efed;--soft:#9db8b5;--mark:#93aaff;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:42rem;margin:auto;padding:4rem 1.5rem}
+h1{font-size:clamp(3rem,12vw,6rem);line-height:.95;margin:0 0 1.5rem;font-weight:750}
+h2{margin:3.5rem 0 .75rem;font-size:1.5rem}
+p{margin:0 0 1rem}
+.soft{color:var(--soft)}
+a{color:var(--mark);text-underline-offset:.2em}
+.intro{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:start}
+.intro p{flex:1 1 16rem}
+.intro img{width:12rem;max-width:100%;border-radius:.5rem}
+#reviews{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.5rem 1rem;border:2px solid var(--soft);border-radius:.75rem;padding:1.25rem 1rem}
+#reviews blockquote{margin:0;min-height:7rem;display:flex;flex-direction:column;justify-content:center;text-align:center}
+#reviews blockquote[hidden]{display:none}
+#reviews .arrow{font:inherit;font-size:2rem;line-height:1;color:var(--mark);background:none;border:0;cursor:pointer;padding:.25rem .5rem}
+#reviews .nums{grid-column:1/-1;display:flex;justify-content:center;gap:.5rem}
+#reviews .nums button{font:inherit;font-size:.9rem;width:2rem;height:2rem;border-radius:50%;border:1px solid var(--soft);background:none;color:var(--soft);cursor:pointer}
+#reviews .nums button[aria-current="true"]{background:var(--mark);border-color:var(--mark);color:var(--bg)}
+figure{margin:1.5rem 0}
+figure img{display:block;width:100%;border-radius:.5rem}
+figcaption{margin-top:.5rem;font-size:.95rem;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Tai Belke</h1>
+  <div class="intro">
+    <div style="flex:1 1 16rem">
+      <p>I’m Tai Belke, an Honours Statistics student at UBC running self-developed camps in both Vancouver and Victoria. I have taught 15+ cohorts with 150+ individual students.</p>
+      <p>Throughout the school year I run coding and chess courses for elementary school students, and in the summer I combine coding and chess into a single full-day summer camp that lets students build intention, learn pattern recognition and logically reason through complex chess tactics or code blocks.</p>
+    </div>
+    <img src="photo.jpg" alt="Tai Belke">
+  </div>
+
+  <h2>Ethos</h2>
+  <p>The main goal of my courses is for students to learn to reason independently through creative problems.</p>
+  <p>My #1 lesson for all my students is to think about your intention when approaching problems. What are your short- and long-term goals for a problem, and how do your choices move you forward? I ask students to consider how a certain move contributes to a future checkmate, or why a certain line of code is necessary to create a feature.</p>
+  <p>Working through creative problems this way lets students explore new skills that aren’t a focus of elementary curriculums, better preparing them for future classes where reasoning rather than memorization is required.</p>
+
+  <h2>Summer Camps</h2>
+  <p>My camps combine chess and coding over a 5–6 hour day, mixing the activities throughout to keep students engaged. A typical day breaks down into roughly 2.5 hours of coding, 2.25 hours of chess, and 1.25 hours of snacks and lunch breaks.</p>
+  <p>Throughout the camp I want students to learn soft skills by applying them to both tasks. Logical reasoning is built by tracing out multi-move chess tactics and by seeing how code would compile in certain cases. Spatial visualization is trained by learning to see multiple moves ahead, and by understanding what our code would do if given a certain command.</p>
+  <p>At the end of the camp, students compete in a chess tournament and have made two games they customized themselves, which they can show to their parents. Examples of games we’ve made include Pong, Space Invaders, Tower Defense, and Fruit Ninja.</p>
+  <p>My camp has now run for three consecutive summers, and every one has had full registration with waitlists. Please <a href="mailto:taisbelke@gmail.com">contact me</a> if you’d like me to bring my camps to your institution!</p>
+
+  <figure>
+    <img src="camp.jpg" alt="[Describe the photo]" onerror="this.style.display='none'">
+    <figcaption>[Caption]</figcaption>
+  </figure>
+
+  <h2>Term Courses</h2>
+  <p>During the school year, I teach coding and chess courses for elementary school students. Each course meets every week for 1–2 hours and runs for a full term.</p>
+  <p>What each course covers depends on the term. See the course description from the host institution, or <a href="mailto:taisbelke@gmail.com">contact me</a> for details.</p>
+
+  <h2>Clients</h2>
+  <p><strong>Thunderbird Community Centre, Vancouver, BC</strong> · 2023–2025<br><span class="soft">Taught 10+ courses and camps, and first ran my summer camp here.</span></p>
+  <p><strong>Kerrisdale Community Centre, Vancouver, BC</strong> · 2025–2026<br><span class="soft">Taught 3 term courses, adapting my teaching for larger groups.</span></p>
+  <p><strong>St. Michaels University School, Victoria, BC</strong> · Summer 2026<br><span class="soft">Brought my camp to Victoria for the first time, at a leading independent school.</span></p>
+
+  <h2>Reviews</h2>
+  <div id="reviews" role="region" aria-label="Reviews">
+    <button type="button" class="arrow" data-step="-1" aria-label="Previous review">‹</button>
+    <div class="slides">
+      <blockquote>“[Tai] understands the weaknesses and strengths of each child very well, and knows how to tailor feedback”<br><span class="soft">Program coordinator at Thunderbird Community Centre</span></blockquote>
+      <blockquote hidden>“I’ve never seen [my son] come home from a camp this happy”<br><span class="soft">Parent at St. Michaels Summer Camp</span></blockquote>
+      <blockquote hidden>“Thank you for creating this community for my son”<br><span class="soft">Parent at Kerrisdale Community Chess Course</span></blockquote>
+      <blockquote hidden>“[My daughter] would come home from camp and want to keep coding”<br><span class="soft">Parent at St. Michaels Summer Camp</span></blockquote>
+      <blockquote hidden>“I commend [Tai’s] ability to keep large groups focused on learning”<br><span class="soft">Staff at Kerrisdale Community Centre</span></blockquote>
+    </div>
+    <button type="button" class="arrow" data-step="1" aria-label="Next review">›</button>
+    <div class="nums"></div>
+  </div>
+
+  <h2>About me</h2>
+  <p>I’m Tai. Outside of teaching, I’m a student at UBC in Vancouver, Canada, and I’ve worked as an actuarial analyst and a machine learning research assistant.</p>
+  <p>I played a lot of chess and programmed a lot when I was younger, and I believe these hobbies gave me strong analytical thinking skills that informed the work I’ve done. My dream is to see as much of the world as possible, and I’d like to do that by bringing my courses to as many cities as I can.</p>
+
+  <h2>Contact</h2>
+  <p>Feel free to reach out. I’d love to bring my camp to your institution, clarify questions about curriculum, or just chat about educational philosophy. Reach out with any questions you may have!</p>
+  <p><a href="mailto:taisbelke@gmail.com">taisbelke@gmail.com</a></p>
+</main>
+<script>
+const box=document.getElementById('reviews'),q=box.querySelectorAll('blockquote'),nums=box.querySelector('.nums');
+let i=0;
+q.forEach((_,k)=>{const b=document.createElement('button');b.type='button';b.textContent=k+1;b.setAttribute('aria-label','Review '+(k+1)+' of '+q.length);b.onclick=()=>show(k);nums.appendChild(b)});
+function show(n){q[i].hidden=true;i=(n+q.length)%q.length;q[i].hidden=false;nums.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k===i))}
+box.querySelectorAll('.arrow').forEach(b=>b.onclick=()=>show(i+ +b.dataset.step));
+show(0);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+  setInterval(()=>{if(!box.matches(':hover, :focus-within'))show(i+1)},6000);
+</script>
+</body>
+</html>
